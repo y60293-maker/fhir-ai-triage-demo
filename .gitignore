@@ -1,0 +1,11 @@
+# 環境變數與金鑰（最重要）
+.env
+.env.local
+.env.*
+
+# 套件資料夾
+node_modules/
+
+# 打包與暫存檔
+dist/
+*.log
